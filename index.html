@@ -39,7 +39,7 @@
 
 <script type="importmap">
 { "imports": {
-  "three": "./three.module.min.js"
+  "three": "./three.module.min-0e64dc2c.js"
 } }
 </script>
 <script type="module">
@@ -67,7 +67,7 @@ holder.position.set(0, -0.12, -DEPTH);
 camera.add(holder); scene.add(camera);
 
 let model = null, baseScale = 1;
-new GLTFLoader().load('tree.glb', g => {
+new GLTFLoader().load('tree-7728de7e.glb', g => {
   model = g.scene;
   const box = new THREE.Box3().setFromObject(model);
   const size = box.getSize(new THREE.Vector3());
